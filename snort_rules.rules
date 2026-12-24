@@ -1,0 +1,13 @@
+# Snort-style rules mirroring the Python NIDS detection logic
+# Author: Bhaumik Manish Bisht (CodeAlpha Task 4)
+# Use with Snort/Suricata on a network you own or may monitor.
+
+alert tcp any any -> $HOME_NET 23 (msg:"Suspicious Telnet connection"; sid:1000001; rev:1;)
+alert tcp any any -> $HOME_NET 3389 (msg:"Suspicious RDP connection"; sid:1000002; rev:1;)
+alert tcp any any -> $HOME_NET 4444 (msg:"Possible Metasploit reverse shell port"; sid:1000003; rev:1;)
+alert tcp any any -> $HOME_NET 80 (msg:"SQL injection attempt - UNION SELECT"; content:"UNION SELECT"; nocase; sid:1000004; rev:1;)
+alert tcp any any -> $HOME_NET 80 (msg:"SQL injection attempt - OR 1=1"; content:"OR 1=1"; nocase; sid:1000005; rev:1;)
+alert tcp any any -> $HOME_NET 80 (msg:"XSS attempt - script tag"; content:"<script>"; nocase; sid:1000006; rev:1;)
+alert tcp any any -> $HOME_NET 80 (msg:"Path traversal attempt"; content:"../"; sid:1000007; rev:1;)
+alert icmp any any -> $HOME_NET any (msg:"ICMP flood"; threshold:type both, track by_src, count 20, seconds 10; sid:1000008; rev:1;)
+alert tcp any any -> $HOME_NET 80 (msg:"Possible SYN flood"; flags:S; threshold:type both, track by_src, count 20, seconds 10; sid:1000009; rev:1;)

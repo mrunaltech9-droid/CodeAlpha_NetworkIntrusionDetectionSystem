@@ -1,0 +1,7 @@
+time,severity,rule,src_ip,dst_ip,detail
+16:41:25,Medium,Suspicious port,203.0.113.66,192.168.1.50,connection to port 23 (Telnet)
+16:41:25,High,Port scan detected,203.0.113.66,192.168.1.50,10 distinct ports probed
+16:41:25,Critical,Possible SYN flood,203.0.113.66,192.168.1.50,20 SYN packets
+16:41:25,High,ICMP flood detected,198.51.100.23,192.168.1.50,20 ICMP packets
+16:41:25,Medium,Suspicious port,203.0.113.66,192.168.1.50,connection to port 4444 (Metasploit default)
+16:41:25,High,Malicious payload signature,203.0.113.66,192.168.1.50,payload contains '' or 1=1'

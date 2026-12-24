@@ -1,0 +1,12 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<title>NIDS Dashboard - Bhaumik Bisht</title>
+<style>body{font-family:Arial,sans-serif;margin:32px;background:#0f172a;color:#e2e8f0}
+.bar{background:#38bdf8;height:18px;border-radius:4px;min-width:8px}
+.row{display:flex;gap:12px;align-items:center;margin:8px 0}.row span{width:260px}
+table{border-collapse:collapse;width:100%;margin-top:20px}
+td,th{border:1px solid #334155;padding:8px;text-align:left}</style></head><body>
+<h1>Network Intrusion Detection Dashboard</h1>
+<p>Total alerts: <b>6</b> | Recommended blocklist: 198.51.100.23, 203.0.113.66</p>
+<h2>Alerts by rule</h2><div class="row"><span>Suspicious port</span><div class="bar" style="width:100%"></div><b>2</b></div><div class="row"><span>Port scan detected</span><div class="bar" style="width:50%"></div><b>1</b></div><div class="row"><span>Possible SYN flood</span><div class="bar" style="width:50%"></div><b>1</b></div><div class="row"><span>ICMP flood detected</span><div class="bar" style="width:50%"></div><b>1</b></div><div class="row"><span>Malicious payload signature</span><div class="bar" style="width:50%"></div><b>1</b></div>
+<h2>Alert log</h2><table><tr><th>Time</th><th>Severity</th><th>Rule</th><th>Source</th><th>Destination</th><th>Detail</th></tr><tr><td>16:41:25</td><td>Medium</td><td>Suspicious port</td><td>203.0.113.66</td><td>192.168.1.50</td><td>connection to port 23 (Telnet)</td></tr><tr><td>16:41:25</td><td>High</td><td>Port scan detected</td><td>203.0.113.66</td><td>192.168.1.50</td><td>10 distinct ports probed</td></tr><tr><td>16:41:25</td><td>Critical</td><td>Possible SYN flood</td><td>203.0.113.66</td><td>192.168.1.50</td><td>20 SYN packets</td></tr><tr><td>16:41:25</td><td>High</td><td>ICMP flood detected</td><td>198.51.100.23</td><td>192.168.1.50</td><td>20 ICMP packets</td></tr><tr><td>16:41:25</td><td>Medium</td><td>Suspicious port</td><td>203.0.113.66</td><td>192.168.1.50</td><td>connection to port 4444 (Metasploit default)</td></tr><tr><td>16:41:25</td><td>High</td><td>Malicious payload signature</td><td>203.0.113.66</td><td>192.168.1.50</td><td>payload contains '' or 1=1'</td></tr></table>
+</body></html>

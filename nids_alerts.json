@@ -1,0 +1,50 @@
+[
+  {
+    "time": "16:41:25",
+    "severity": "Medium",
+    "rule": "Suspicious port",
+    "src_ip": "203.0.113.66",
+    "dst_ip": "192.168.1.50",
+    "detail": "connection to port 23 (Telnet)"
+  },
+  {
+    "time": "16:41:25",
+    "severity": "High",
+    "rule": "Port scan detected",
+    "src_ip": "203.0.113.66",
+    "dst_ip": "192.168.1.50",
+    "detail": "10 distinct ports probed"
+  },
+  {
+    "time": "16:41:25",
+    "severity": "Critical",
+    "rule": "Possible SYN flood",
+    "src_ip": "203.0.113.66",
+    "dst_ip": "192.168.1.50",
+    "detail": "20 SYN packets"
+  },
+  {
+    "time": "16:41:25",
+    "severity": "High",
+    "rule": "ICMP flood detected",
+    "src_ip": "198.51.100.23",
+    "dst_ip": "192.168.1.50",
+    "detail": "20 ICMP packets"
+  },
+  {
+    "time": "16:41:25",
+    "severity": "Medium",
+    "rule": "Suspicious port",
+    "src_ip": "203.0.113.66",
+    "dst_ip": "192.168.1.50",
+    "detail": "connection to port 4444 (Metasploit default)"
+  },
+  {
+    "time": "16:41:25",
+    "severity": "High",
+    "rule": "Malicious payload signature",
+    "src_ip": "203.0.113.66",
+    "dst_ip": "192.168.1.50",
+    "detail": "payload contains '' or 1=1'"
+  }
+]
